@@ -13,7 +13,7 @@ urvil joshi
   ├─ motto    : I build backend systems that stay up
   ├─ focus    : Java, Spring Boot & microservices, 8+ years in
   ├─ journey  : national ID infrastructure (MOSIP) → connected cars (HARMAN)
-  ├─ weakness : concurrency, and making systems observable
+  ├─ soft spot: concurrency, and making systems observable
   ├─ side     : writing & filming about AI coding agents (FluxStack)
   ├─ site     : https://urvil.dev
   └─ status   : open to collaborate on anything that excites me
