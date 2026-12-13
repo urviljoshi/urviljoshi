@@ -2,28 +2,39 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=110&section=header&text=urvil%40github%3A~%24%20_&fontSize=44&fontColor=39ff14&fontAlignY=55" alt="urvil@github:~$" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+working+on+Harman's+Digital+Key;%3E+casting+spells+with+hand+gestures;%3E+putting+pixel+pets+on+your+taskbar;%3E+shipping+MCP+servers;%3E+let's+build+something+weird" alt="typing"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+backend+engineer%2C+8+years+in;%3E+building+connected+cars+%40+HARMAN;%3E+shipped+digital+ID+at+national+scale+(MOSIP);%3E+let's+build+something" alt="typing"/></a>
 
 </div>
 
 ```console
 urvil@github:~$ whoami
 urvil joshi
-  ├─ role     : engineer @ Harman, working on Digital Key
-  ├─ loves    : backend systems, side projects that shouldn't exist
+  ├─ role     : Software Engineer II @ HARMAN
+  ├─ focus    : backend systems, 8 years in
+  ├─ site     : https://urvil.dev
   └─ status   : open to collaborate on anything that excites me
 ```
 
 ```console
-urvil@github:~$ ls -la ~/projects
+urvil@github:~$ ls ~/work
+```
+
+| | project | what it is |
+|:-:|:--|:--|
+| 🚗 | [**Harman Ignite**](https://car.harman.com/solutions/automotive-engineering-services) | Connected-car platform delivering automotive solutions and services to carmakers `Java · Spring Boot · Microservices` · *2022 – now* |
+| 🪪 | [**MOSIP**](https://www.mosip.io/) | Modular Open Source Identity Platform that countries use to build digital ID systems; worked on its core services `Java · Spring Boot · Kafka · Keycloak` · *2018 – 2022* |
+
+```console
+urvil@github:~$ ls ~/side-projects
 ```
 
 | | project | what it does |
 |:-:|:--|:--|
-| 🧙 | [**gesture-mage**](https://github.com/urviljoshi/gesture-mage) | Browser game: cast spells with real hand gestures via your webcam `TypeScript · MediaPipe · Phaser` |
-| 🐾 | [**pet-companion**](https://github.com/urviljoshi/pet-companion) | Turn your own pet into a pixel-art companion that walks on your taskbar `JavaScript` |
-| 🔌 | [**mcp_servers**](https://github.com/urviljoshi/mcp_servers) | Model Context Protocol servers for AI tooling `Java` |
-| ✍️ | [**medium2x**](https://github.com/urviljoshi/medium2x) | Convert a Medium article into an X thread with much less hassle `Python` |
+| ✍️ | [**medium2x**](https://github.com/urviljoshi/medium2x) | Turns a Medium article into a paste-ready X Article, keeping headings, lists, links and images `Python` |
+| 🛰️ | **orbit-api** *(repo coming soon)* | FastAPI service shaped like a real SaaS backend: auth, billing, webhooks, notifications. A teaching codebase for videos `Python` |
+| 🎧 | [**Bluex**](https://github.com/urviljoshi/Bluex) | Native Android music player for music you already own. Local-first, no accounts, no subscription `Kotlin` |
+
+> more at **[urvil.dev](https://urvil.dev)**
 
 ```console
 urvil@github:~$ cat ~/.stack
@@ -61,16 +72,13 @@ urvil@github:~$ tail -n 5 ~/medium/posts.log
 urvil@github:~$ ./snake --eat contributions
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake-dark.svg"/>
-</picture>
+<img alt="contribution snake" width="100%" src="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake-dark.svg?v=2"/>
 
 ```console
 urvil@github:~$ ping urvil --socials
 ```
 
+[![urvil.dev](https://img.shields.io/badge/urvil.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=39ff14)](https://urvil.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff14)](https://www.linkedin.com/in/urviljoshi/)
 [![Medium](https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=39ff14)](https://medium.com/@urvvil08)
 [![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=39ff14)](https://x.com/urvvil)
