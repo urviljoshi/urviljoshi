@@ -1,24 +1,81 @@
-# 💫 About Me:
-🔭 I'm currently working on Harman's Digital Key<br>👯 I’m looking to collaborate on anything that excites me so lets connect<br>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=110&section=header&text=urvil%40github%3A~%24%20_&fontSize=44&fontColor=39ff14&fontAlignY=55" alt="urvil@github:~$" width="100%"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/urviljoshi/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@urvvil08) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/urvvil)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+working+on+Harman's+Digital+Key;%3E+casting+spells+with+hand+gestures;%3E+putting+pixel+pets+on+your+taskbar;%3E+shipping+MCP+servers;%3E+let's+build+something+weird" alt="typing"/></a>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=for-the-badge&logo=SONARLINT&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=urviljoshi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=urviljoshi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=urviljoshi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=urviljoshi&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+```console
+urvil@github:~$ whoami
+urvil joshi
+  ├─ role     : engineer @ Harman, working on Digital Key
+  ├─ loves    : backend systems, side projects that shouldn't exist
+  └─ status   : open to collaborate on anything that excites me
+```
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=urviljoshi&limit=5&theme=dark&combine_all_yearly_contributions=true)
+```console
+urvil@github:~$ ls -la ~/projects
+```
 
----
+| | project | what it does |
+|:-:|:--|:--|
+| 🧙 | [**gesture-mage**](https://github.com/urviljoshi/gesture-mage) | Browser game: cast spells with real hand gestures via your webcam `TypeScript · MediaPipe · Phaser` |
+| 🐾 | [**pet-companion**](https://github.com/urviljoshi/pet-companion) | Turn your own pet into a pixel-art companion that walks on your taskbar `JavaScript` |
+| 🔌 | [**mcp_servers**](https://github.com/urviljoshi/mcp_servers) | Model Context Protocol servers for AI tooling `Java` |
+| ✍️ | [**medium2x**](https://github.com/urviljoshi/medium2x) | Convert a Medium article into an X thread with much less hassle `Python` |
+
+```console
+urvil@github:~$ cat ~/.stack
+```
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,py,ts,js,hibernate,maven,tomcat&theme=dark" alt="languages and frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=kafka,mongodb,mysql,postgres,nginx,docker,kubernetes,jenkins,grafana,postman,git,github&theme=dark" alt="infra and tools"/>
+</p>
+
+```console
+urvil@github:~$ neofetch --github
+```
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=urviljoshi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=39ff14&text_color=c9d1d9&ring_color=39ff14" alt="stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=urviljoshi&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9" alt="top languages"/>
+</p>
+<img src="https://streak-stats.demolab.com/?user=urviljoshi&hide_border=true&background=0d1117&ring=39ff14&fire=39ff14&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=39ff14&sideLabels=39ff14&dates=8b949e&stroke=30363d" alt="streak"/>
+
+```console
+urvil@github:~$ tail -n 5 ~/medium/posts.log
+```
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+```console
+urvil@github:~$ ./snake --eat contributions
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/urviljoshi/urviljoshi/output/snake-dark.svg"/>
+</picture>
+
+```console
+urvil@github:~$ ping urvil --socials
+```
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff14)](https://www.linkedin.com/in/urviljoshi/)
+[![Medium](https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=39ff14)](https://medium.com/@urvvil08)
+[![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=39ff14)](https://x.com/urvvil)
+
+```console
+urvil@github:~$ exit
+logout. thanks for stopping by ✌️
+```
+
+<div align="center">
+
 [![](https://visitcount.itsvg.in/api?id=urviljoshi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
