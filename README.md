@@ -49,7 +49,7 @@ tooling     → Maven · Git · Claude Code · AI agents
 ```
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,py,ts,js,hibernate,maven,tomcat&theme=dark" alt="languages and frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,py,hibernate,maven,tomcat&theme=dark" alt="languages and frameworks"/><br/>
   <img src="https://skillicons.dev/icons?i=kafka,mongodb,mysql,postgres,nginx,docker,kubernetes,jenkins,grafana,postman,git,github&theme=dark" alt="infra and tools"/>
 </p>
 
