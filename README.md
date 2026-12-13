@@ -35,7 +35,6 @@ urvil@github:~$ ls ~/side-projects
 | | project | what it does |
 |:-:|:--|:--|
 | ✍️ | [**medium2x**](https://github.com/urviljoshi/medium2x) | Turns a Medium article into a paste-ready X Article, keeping headings, lists, links and images `Python` |
-| 🛰️ | **orbit-api** *(repo coming soon)* | FastAPI service shaped like a real SaaS backend: auth, billing, webhooks, notifications. A teaching codebase for videos `Python` |
 | 🎧 | [**Bluex**](https://github.com/urviljoshi/Bluex) | Native Android music player for music you already own. Local-first, no accounts, no subscription `Kotlin` |
 
 > more at **[urvil.dev](https://urvil.dev)**
