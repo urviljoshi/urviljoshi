@@ -81,6 +81,12 @@ urvil@github:~$ tail -n 5 ~/fluxstack/uploads.log
 ```
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
+- `2026-11-19` [Your Claude App Can Look Like THIS &lpar;Claude Themes&rpar;](https://www.youtube.com/shorts/MEdVDSn0t7k)
+- `2026-11-10` [I gave Claude Fable 5.2 ONE prompt: build an operating system #shorts #fable52 #anthropic](https://www.youtube.com/shorts/pWy3vya1c3Y)
+- `2026-10-02` [Karpathy&#39;s 4 Levels for Understanding AI Output](https://www.youtube.com/shorts/QGbAYarQdbs)
+- `2026-07-25` [Claude Opus 5 Made Me Perlin Noise Flow Field #claudeopus5 #claudeai #shorts](https://www.youtube.com/shorts/nRSikmfa8-M)
+- `2026-07-05` [I Made 3 AIs Rebuild My Coffee Timer ☕ You Pick the Winner &lpar;1, 2 or 3?&rpar; #claude #chatgpt #ai](https://www.youtube.com/shorts/Ar6jPiyQPF8)
+
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
 ```console
