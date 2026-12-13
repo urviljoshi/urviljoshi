@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=110&section=header&text=urvil%40github%3A~%24%20_&fontSize=44&fontColor=39ff14&fontAlignY=55" alt="urvil@github:~$" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+backend+engineer%2C+8+years+in;%3E+building+connected+cars+%40+HARMAN;%3E+shipped+digital+ID+at+national+scale+(MOSIP);%3E+let's+build+something" alt="typing"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+backend+engineer%2C+8+years+in;%3E+building+connected+cars+%40+HARMAN;%3E+shipped+digital+ID+at+national+scale+(MOSIP);%3E+filming+AI+coding+agents+on+FluxStack;%3E+let's+build+something" alt="typing"/></a>
 
 </div>
 
@@ -10,7 +10,11 @@
 urvil@github:~$ whoami
 urvil joshi
   ├─ role     : Software Engineer II @ HARMAN
-  ├─ focus    : backend systems, 8 years in
+  ├─ motto    : I build backend systems that stay up
+  ├─ focus    : Java, Spring Boot & microservices, 8+ years in
+  ├─ journey  : national ID infrastructure (MOSIP) → connected cars (HARMAN)
+  ├─ weakness : concurrency, and making systems observable
+  ├─ side     : writing & filming about AI coding agents (FluxStack)
   ├─ site     : https://urvil.dev
   └─ status   : open to collaborate on anything that excites me
 ```
@@ -38,12 +42,46 @@ urvil@github:~$ ls ~/side-projects
 
 ```console
 urvil@github:~$ cat ~/.stack
+languages   → Java · SQL · Python
+frameworks  → Spring Boot · Spring Data · Spring Security · Spring MVC · Hibernate · Project Reactor
+data        → PostgreSQL · MySQL · MongoDB · Apache Kafka
+platform    → Microservices · REST APIs · Docker · Keycloak · Swagger
+tooling     → Maven · Git · Claude Code · AI agents
 ```
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,kotlin,py,ts,js,hibernate,maven,tomcat&theme=dark" alt="languages and frameworks"/><br/>
   <img src="https://skillicons.dev/icons?i=kafka,mongodb,mysql,postgres,nginx,docker,kubernetes,jenkins,grafana,postman,git,github&theme=dark" alt="infra and tools"/>
 </p>
+
+```console
+urvil@github:~$ cat ~/achievements.log
+[award] MOSIP Outstanding Contribution, presented by Dame Wendy Hall
+[award] Mindtree Outstanding Performance Award
+[award] Mindtree Star Award
+[cert]  Mastering Java Reactive Programming (Udemy, 2025)
+[cert]  Parallel Programming in Java (Rice University, 2021)
+[cert]  Programming for Everybody: Python (University of Michigan, 2019)
+[edu]   B.E. Computer Science, GIT Jaipur (2013 – 2017)
+```
+
+```console
+urvil@github:~$ ls ~/fluxstack --sort=popular
+```
+
+<table>
+<tr><td width="33%" align="center"><a href="https://www.youtube.com/watch?v=04z2M_Nv_Rk"><img src="https://img.youtube.com/vi/04z2M_Nv_Rk/mqdefault.jpg" alt="Karpathy's LLM Wiki Changes Everything"/></a><br/><sub>Karpathy's LLM Wiki Changes Everything</sub></td><td width="33%" align="center"><a href="https://www.youtube.com/watch?v=1OBWOqu81Gw"><img src="https://img.youtube.com/vi/1OBWOqu81Gw/mqdefault.jpg" alt="Turn Videos into ASCII Art in the Terminal"/></a><br/><sub>Turn Videos into ASCII Art in the Terminal</sub></td><td width="33%" align="center"><a href="https://www.youtube.com/watch?v=ComP5bCNIv0"><img src="https://img.youtube.com/vi/ComP5bCNIv0/mqdefault.jpg" alt="GitHub Copilot Guide: Beginner to Pro"/></a><br/><sub>GitHub Copilot Guide: Beginner to Pro</sub></td></tr>
+<tr><td width="33%" align="center"><a href="https://www.youtube.com/watch?v=VEehKa__op8"><img src="https://img.youtube.com/vi/VEehKa__op8/mqdefault.jpg" alt="Pi Coding Agent: The Open-Source Tool That Modifies Itself"/></a><br/><sub>Pi Coding Agent: The Open-Source Tool That Modifies Itself</sub></td><td width="33%" align="center"><a href="https://www.youtube.com/watch?v=CV5uBoA78qI"><img src="https://img.youtube.com/vi/CV5uBoA78qI/mqdefault.jpg" alt="Docker Model Runner: Run AI Models Locally"/></a><br/><sub>Docker Model Runner: Run AI Models Locally</sub></td><td width="33%" align="center"><a href="https://www.youtube.com/watch?v=it4r-lDqQiY"><img src="https://img.youtube.com/vi/it4r-lDqQiY/mqdefault.jpg" alt="Auto-Resolve PRs with an MCP Server"/></a><br/><sub>Auto-Resolve PRs with an MCP Server</sub></td></tr>
+</table>
+
+[![FluxStack](https://img.shields.io/badge/Subscribe-FluxStack-0d1117?style=for-the-badge&logo=youtube&logoColor=39ff14&labelColor=0d1117)](https://www.youtube.com/@fluxstack)
+
+```console
+urvil@github:~$ tail -n 5 ~/fluxstack/uploads.log
+```
+
+<!-- YOUTUBE-VIDEO-LIST:START -->
+<!-- YOUTUBE-VIDEO-LIST:END -->
 
 ```console
 urvil@github:~$ neofetch --github
@@ -80,6 +118,7 @@ urvil@github:~$ ping urvil --socials
 
 [![urvil.dev](https://img.shields.io/badge/urvil.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=39ff14)](https://urvil.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff14)](https://www.linkedin.com/in/urviljoshi/)
+[![YouTube](https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=39ff14)](https://www.youtube.com/@fluxstack)
 [![Medium](https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=39ff14)](https://medium.com/@urvvil08)
 [![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=39ff14)](https://x.com/urvvil)
 
