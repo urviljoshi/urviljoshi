@@ -48,11 +48,13 @@ urvil@github:~$ neofetch --github
 urvil@github:~$ tail -n 5 ~/medium/posts.log
 ```
 
-<!-- BLOG-POST-LIST:START -->- `2026-06-22` [10 Claude Code Features Every Dev Should Know](https://medium.com/@urvvil08/10-claude-code-features-for-daily-work-4b3316b32dee?source=rss-3864c1786c5c------2)
+<!-- BLOG-POST-LIST:START -->
+- `2026-06-22` [10 Claude Code Features Every Dev Should Know](https://medium.com/@urvvil08/10-claude-code-features-for-daily-work-4b3316b32dee?source=rss-3864c1786c5c------2)
 - `2026-05-26` [I Built My Own Spec-Driven Dev Workflow in Claude Code. Here’s What I Learned.](https://medium.com/@urvvil08/i-built-my-own-spec-driven-dev-workflow-in-claude-code-heres-what-i-learned-d7e537b88438?source=rss-3864c1786c5c------2)
 - `2026-05-07` [I tried Pi after watching its founder explain why he quit Claude Code](https://medium.com/@urvvil08/i-tried-pi-after-watching-its-founder-explain-why-he-quit-claude-code-7b747c37fa22?source=rss-3864c1786c5c------2)
 - `2026-04-28` [I Built an Orchestrator AI Agent That Takes My Github issue to Pull Requests.](https://medium.com/@urvvil08/built-an-orchestrator-ai-agent-that-takes-my-issue-to-pull-requests-ab1912c93b52?source=rss-3864c1786c5c------2)
 - `2026-04-20` [Andrej Karpathy’s LLM Wiki: Create your own knowledge base](https://medium.com/@urvvil08/andrej-karpathys-llm-wiki-create-your-own-knowledge-base-8779014accd5?source=rss-3864c1786c5c------2)
+
 <!-- BLOG-POST-LIST:END -->
 
 ```console
