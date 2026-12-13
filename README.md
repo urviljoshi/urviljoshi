@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=110&section=header&text=urvil%40github%3A~%24%20_&fontSize=44&fontColor=39ff14&fontAlignY=55" alt="urvil@github:~$" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+backend+engineer%2C+8+years+in;%3E+building+connected+cars+%40+HARMAN;%3E+shipped+digital+ID+at+national+scale+(MOSIP);%3E+filming+AI+coding+agents+on+FluxStack;%3E+let's+build+something" alt="typing"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+booting+urvil.sh+...;%3E+backend+engineer%2C+8+years+in;%3E+building+connected+cars+%40+HARMAN;%3E+built+national+ID+infrastructure+(MOSIP);%3E+filming+AI+coding+agents+on+FluxStack;%3E+let's+build+something" alt="typing"/></a>
 
 </div>
 
